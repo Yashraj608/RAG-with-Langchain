@@ -1,0 +1,3 @@
+Machine Learning
+Machine learning is a subset of artificial intelligence that focuses on building systems that can learn from data and improve their performance over time without being explicitly programmed.
+It involves the use of algorithms and statistical models to analyze and interpret complex data patterns, enabling computers to make predictions or decisions based on new information.
